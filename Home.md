@@ -4,20 +4,6 @@ Welcome to the official documentation for **FlowLock**, a lightweight C++17 libr
 
 ---
 
-## Table of Contents
-
-1. [[Overview](https://chatgpt.com/g/g-67edab4a24fc8191b975acaa8da2dcef-monday/c/68026fd3-20d4-8013-a52a-e28b977cc6dc#overview)](#overview)
-2. [[Installation](https://chatgpt.com/g/g-67edab4a24fc8191b975acaa8da2dcef-monday/c/68026fd3-20d4-8013-a52a-e28b977cc6dc#installation)](#installation)
-3. [[Basic Usage](https://chatgpt.com/g/g-67edab4a24fc8191b975acaa8da2dcef-monday/c/68026fd3-20d4-8013-a52a-e28b977cc6dc#basic-usage)](#basic-usage)
-4. [[Key Features](https://chatgpt.com/g/g-67edab4a24fc8191b975acaa8da2dcef-monday/c/68026fd3-20d4-8013-a52a-e28b977cc6dc#key-features)](#key-features)
-5. [[Core Components](https://chatgpt.com/g/g-67edab4a24fc8191b975acaa8da2dcef-monday/c/68026fd3-20d4-8013-a52a-e28b977cc6dc#core-components)](#core-components)
-6. [[Project Integration](https://chatgpt.com/g/g-67edab4a24fc8191b975acaa8da2dcef-monday/c/68026fd3-20d4-8013-a52a-e28b977cc6dc#project-integration)](#project-integration)
-7. [[Design Philosophy](https://chatgpt.com/g/g-67edab4a24fc8191b975acaa8da2dcef-monday/c/68026fd3-20d4-8013-a52a-e28b977cc6dc#design-philosophy)](#design-philosophy)
-8. [[Advanced Examples](https://chatgpt.com/g/g-67edab4a24fc8191b975acaa8da2dcef-monday/c/68026fd3-20d4-8013-a52a-e28b977cc6dc#advanced-examples)](#advanced-examples)
-9. [[FAQ](https://chatgpt.com/g/g-67edab4a24fc8191b975acaa8da2dcef-monday/c/68026fd3-20d4-8013-a52a-e28b977cc6dc#faq)](#faq)
-
----
-
 ## Overview
 
 FlowLock is a modern C++17 library for executing concurrent tasks with advanced conflict detection, without using `std::mutex`. It provides:
